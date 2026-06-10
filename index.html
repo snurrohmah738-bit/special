@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(180deg,#ffd6e7,#ffeaf3);
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.page{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+transition:.6s;
+}
+
+.hidden{
+opacity:0;
+pointer-events:none;
+transform:scale(.9);
+}
+
+.card{
+background:white;
+padding:30px;
+width:90%;
+max-width:380px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+h1{
+font-family:"Dancing Script",cursive;
+font-size:50px;
+color:#ff69a6;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:50px;
+background:#ff8fbd;
+color:white;
+font-size:15px;
+cursor:pointer;
+}
+
+.gift{
+font-size:100px;
+animation:bounce 1.5s infinite;
+cursor:pointer;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-10px);}
+}
+
+.envelope{
+font-size:100px;
+cursor:pointer;
+margin-top:20px;
+}
+
+.message{
+line-height:1.8;
+margin-top:15px;
+font-size:14px;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:fall linear infinite;
+opacity:.7;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-100px);
+}
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<!-- PAGE 1 -->
+
+<div class="page" id="page1">
+
+<div class="gift">🎁</div>
+
+<h1>it's your day!</h1>
+
+<button class="btn" onclick="nextPage(1,2)">
+tap here 🤍
+</button>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page hidden" id="page2">
+
+<div class="card">
+
+<h1> haii sayangku </h1>
+
+<p>
+Aku punya sesuatu buat kamu ✨
+</p>
+
+<div class="envelope" onclick="nextPage(2,3)">
+💌
+</div>
+
+<p>Klik amplopnya yaa</p>
+
+</div>
+
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page hidden" id="page3">
+
+<div class="card">
+
+<h1>— for fillar samudra</h1>
+
+<div class="message">
+ 
+ happy birthday sayangku cintaku, semoga sayang semakin dewasa secara mental dan terus menjadi versi terbaik dari dirimu yang lucu dan baik hati, semoga selalu diberi kesehatan, dilancarkan rezekinya, diberkahi umurnya, dan dimudahkan segala urusannya, semoga semua doa dan harapan sayang dikabulkan aamiin, hari ini tepat tanggal 16 juni 2026 bertambah usiamu jadi 18, kamu adalah seorang lelaki yang membuat hari-hari ku berwarna, kita sudah melewati banyak sekali cerita suka dan duka. semoga kita akan akan selamanya bersama ya cintakuu
+ 
+
+</div>
+
+<button class="btn" onclick="nextPage(3,4)">
+lanjut 💕
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 4 -->
+
+<div class="page hidden" id="page4">
+
+<div class="card">
+
+<h1>One More Thing 🌷</h1>
+
+<div class="message">
+
+aku cuma mau bilang, terima kasih sudah hadir di dunia ini. makasih ya cintaku udah menemani aku sejauh ini. makasih juga udah memahami aku setiap hari, aku selalu bersyukur mendapatkan kamu yang selalu sabar menghadapi aku hehe, sayang ku selalu semangat ya sayang.
+ngeluhnya sama aku aja, bilang capenya sama aku aja, aku selalu siap menjadi sandaranmu dimana kamu berada jangan ngerasa/mikir kamu ganggu, aku ga pernah mikir kamu ganggu aku ko ngga.
+walaupun kamu jarang ngungkapin rasa cape kamu, tapi aku selalu ngerti ko dengan rasa cape kamu, jangan pernah nyerah ya cinta !!
+You deserve all the love and happiness 🤍
+
+<button class="btn" onclick="nextPage(4,5)">
+lanjut lagi 🤍
+</button>
+
+</div>
+
+</div>
+
+</div>
+<!-- PAGE 5 -->
+<div class="page hidden" id="page5">
+
+<div class="card">
+
+<h1> special </h1>
+
+<img src="love.jpg" alt="Foto" class="foto"
+style="
+width:100%;
+max-width:250;
+height:auto;
+
+border-radius:20px;
+margin:15px 0;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+">
+
+<div class="message">
+
+<p>
+aku milih foto ini karena setiap kali melihatnya, aku selalu tersenyum hehe(⁠≧⁠▽⁠≦⁠)
+<p>
+</div>
+
+<button class="btn" onclick="nextPage(5,6)">
+lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page hidden" id="page6">
+
+<div class="card">
+
+<h1>for you🌷</h1>
+
+<div class="message">
+ 
+aku ingin bilang satu hal terima kasih karena sudah hadir di hidupku, mungkin aku tidak selalu bisa membuat harimu sempurna, tapi aku selalu berharap kamu mendapatkan kebahagiaan yang kamu pantas dapatkan.
+semoga setiap doa baik yang kamu panjatkan kembali kepadamu dengan cara yang paling indah. dan semoga apa pun yang kamu impikan,perlahan menjadi kenyataan. amiinn
+
+happy birthday to my favorite person! 🩵🤍
+i hope your day is filled with happiness, laughter, and everything you love.
+i love you more than you'll ever know, babyyyy! 🤍✨
+
+Enjoy your special day!
+
+aku akan selalu mendoakan hal-hal baik untukmu,
+hari ini, besok, dan seterusnya. ✨🤍
+
+</div>
+</div>
+
+</div>
+
+<button
+
+<audio autoplay loop></audio>
+
+<source src="lagu.mp3" type="audio/mpeg">
+
+</audio>
+
+ <script>
+function nextPage(a,b){
+  
+  
+document.getElementById("page"+a).classList.add("hidden");
+document.getElementById("page"+b).classList.remove("hidden");
+}
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="🤍";
+
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
